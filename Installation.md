@@ -17,12 +17,13 @@ wstool update -t src
 
 3. Install dependencies
 
-    sudo apt-get install gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev libopenni2-* ros-kinetic-serial libopencv-dev libv4l-dev v4l-utils qv4l2 v4l2ucp 
+    sudo apt-get install gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev libopenni2-* libopencv-dev libv4l-dev v4l-utils qv4l2 v4l2ucp 
+    sudo apt-get install ros-kinetic-serial ros-kinetic-desktop-full ros-kinectic-moveit ros-kinetic-controller-manager ros-kinetic-industrial-core
 
 4. Compile ROS workspace with catkin
 
-    catkin_make -DGSTREAMER_VERSION_1_x=On -DENABLE_I3DR_ALG=OFF -DCATKIN_WHITELIST_PACKAGES="" OFF
-
+    #catkin_make -DGSTREAMER_VERSION_1_x=On -DENABLE_I3DR_ALG=OFF -DCATKIN_WHITELIST_PACKAGES="" OFF
+    catkin_make -DGSTREAMER_VERSION_1_x=On -DENABLE_I3DR_ALG=OFF
 
 # Packages
 
@@ -113,7 +114,7 @@ And some ROS bits which you may not already have:
 
 **Solution** 
 
-Code needed a changin
+The problem has now been fixed so using an old commit. Update to the latest repository commit. 
 
 ### What is different in image_pipeline? 
 
@@ -219,13 +220,9 @@ fatal error: pylon/PylonIncludes.h: No such file or directory
 
 **Solution**
 
-Use the local catkin make (alias ctkmakepackage)
+Build pylon_camera package first
 
-    roscd pylon_camera
-    ctknmakepackage
+    catkin_make --pkg pylon_camera
 
 ### Missing OpenCV 3.4.1
-
-It is not the one with ROS Kinetic one
-
-Use -DENABLE_I3DR_ALG=OFF during catkin_make
+The package that required it no longer need 3.4.1 and can work with kinetics default 3.3.1
