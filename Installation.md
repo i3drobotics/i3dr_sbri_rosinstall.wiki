@@ -22,7 +22,6 @@ wstool update -t src
 
 4. Compile ROS workspace with catkin
 
-    #catkin_make -DGSTREAMER_VERSION_1_x=On -DENABLE_I3DR_ALG=OFF -DCATKIN_WHITELIST_PACKAGES="" OFF
     catkin_make -DGSTREAMER_VERSION_1_x=On -DENABLE_I3DR_ALG=OFF
 
 # Packages
