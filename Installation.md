@@ -88,6 +88,13 @@ And some ROS bits which you may not already have:
 
     sudo apt install ros-kinetic-joint-state-publisher ros-kinetic-stereo-image-proc ros-kinetic-robot-state-publisher ros-kinetic-xacro
 
+Copy udev rules for usb permission:
+
+```bash
+cd path/to/i3dr_deimos/
+sudo cp udev/99-uvc.rules /etc/udev/rules.d/
+```
+
 # Issues
 
 ## Open
