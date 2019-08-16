@@ -18,7 +18,7 @@ wstool update -t src
 3. Install dependencies
 
     sudo apt-get install gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev libopenni2-* libopencv-dev libv4l-dev v4l-utils qv4l2 v4l2ucp 
-    sudo apt-get install ros-kinetic-serial ros-kinetic-desktop-full ros-kinectic-moveit ros-kinetic-controller-manager ros-kinetic-industrial-core
+    sudo apt-get install ros-kinetic-serial ros-kinetic-desktop-full ros-kinectic-moveit ros-kinetic-controller-manager ros-kinetic-industrial-core ros-kinetic-rtabmap-ros
 
 4. Compile ROS workspace with catkin
 
